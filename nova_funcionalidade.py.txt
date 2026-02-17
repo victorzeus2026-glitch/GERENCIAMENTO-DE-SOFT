@@ -1,0 +1,5 @@
+# Nova funcionalidade solicitada pelo time de operações
+def cadastrar_cliente(nome):
+    print(f"Cliente {nome} cadastrado com sucesso!")
+
+# Mudanças realizadas para integração do sistema

@@ -1,0 +1,6 @@
+# Arquivo principal do sistema
+def iniciar_sistema():
+    print("Sistema de Gestão de Clientes - Versão 1.0")
+
+if __name__ == "__main__":
+    iniciar_sistema()
